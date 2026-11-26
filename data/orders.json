@@ -1,0 +1,6 @@
+{
+  "ORD-1001": {"item": "Wireless Earbuds", "status": "Shipped", "eta": "2 days", "days_since_delivery": null, "amount": 59.99},
+  "ORD-1002": {"item": "Running Shoes", "status": "Delivered", "eta": null, "days_since_delivery": 5, "amount": 89.00},
+  "ORD-1003": {"item": "Laptop Stand", "status": "Delivered", "eta": null, "days_since_delivery": 45, "amount": 34.50},
+  "ORD-1004": {"item": "Smart Watch", "status": "Processing", "eta": "5 days", "days_since_delivery": null, "amount": 149.99}
+}
